@@ -12,7 +12,7 @@
 [![Download OolFikr v1.0.0](https://img.shields.io/badge/Download_APK-v1.0.0-4A6B5D?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mr-baz-tnt/ool-fikr/releases/download/v1.0.0/OolFikr-v1.0.0.apk)
 [![All Releases](https://img.shields.io/badge/Releases-GitHub-2F2A26?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mr-baz-tnt/ool-fikr/releases)
 
-**[العربية](#-أوول-فكر)** · **[English](#-english)** · **[الخصوصية / Privacy](https://mr-baz-tnt.github.io/ool-fikr-privacy/)**
+**[العربية](#-أوول-فكر)** · **[English](#-english)** · **[لقطات الشاشة / Screenshots](#-لقطات-الشاشة--screenshots)** · **[الخصوصية / Privacy](https://mr-baz-tnt.github.io/ool-fikr-privacy/)**
 
 </div>
 
@@ -66,16 +66,21 @@ Good thoughts show up at random moments — on a walk, right before sleep, in th
 - **Crafted to the Millimeter for Calm**: Instant voice or text capture, a thumb-friendly tactile category dial, clear step-by-step views, two eye-friendly themes (**Warm Paper** & **Night Dark**), and full bilingual support (Arabic / English).
 - **Encrypted Backup (`.oolfikr`)**: Export a fully encrypted backup locked with a password only you hold, so you can move your ideas to any new phone safely with no forced cloud.
 
-<!--
 ---
 
 ## 📸 لقطات الشاشة / Screenshots
-Uncomment this section once 01-home.png, 02-ideas.png, and 03-polish.png are added to docs/screenshots/.
 
-| الشاشة الرئيسية — التقاط فوري<br/>*Home — Instant Capture* | صندوق الأفكار وبكرة التصنيفات<br/>*Ideas Box & Tactile Dial* | «سنفرة وتلميع» — خطوة بخطوة<br/>*Sand & Polish — Step by Step* |
+<div align="center">
+
+| الرئيسية — ورقي دافئ (عربي)<br/>*Home — Warm Paper (AR)* | الرئيسية — داكن ليلي (EN)<br/>*Home — Night Dark (EN)* | صندوق الأفكار وبكرة التصنيفات<br/>*Ideas Box & Tactile Dial* |
 | :---: | :---: | :---: |
-| ![Home Screen](docs/screenshots/01-home.png) | ![Ideas Screen](docs/screenshots/02-ideas.png) | ![Sand & Polish](docs/screenshots/03-polish.png) |
--->
+| <img src="docs/screenshots/01-home-light-ar.jpg" alt="Home Light Arabic" width="230" /> | <img src="docs/screenshots/02-home-dark-en.jpg" alt="Home Dark English" width="230" /> | <img src="docs/screenshots/03-ideas-dark-en.jpg" alt="Ideas Screen" width="230" /> |
+
+| خطوات هادية (عربي)<br/>*Calm Steps (AR)* | خطوات هادية (EN)<br/>*Calm Steps (EN)* | تفاصيل الفكرة و«سنفرة وتلميع»<br/>*Idea Detail & Sand & Polish* |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/04-steps-light-ar.jpg" alt="Steps Light Arabic" width="230" /> | <img src="docs/screenshots/05-steps-dark-en.jpg" alt="Steps Dark English" width="230" /> | <img src="docs/screenshots/06-detail-dark-en.jpg" alt="Idea Detail" width="230" /> |
+
+</div>
 
 ---
 
