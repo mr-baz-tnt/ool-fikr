@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/assets/icon.png" alt="Ool Fikr Icon" width="96" />
+
 # أوول فكر — Ool Fikr
 
 **صندوق أفكار هادي للأندرويد — بدون تواريخ، بدون ضغط، وبدون ذنب.**  
@@ -10,7 +12,7 @@
 [![Download OolFikr v1.0.0](https://img.shields.io/badge/Download_APK-v1.0.0-4A6B5D?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mr-baz-tnt/ool-fikr/releases/download/v1.0.0/OolFikr-v1.0.0.apk)
 [![All Releases](https://img.shields.io/badge/Releases-GitHub-2F2A26?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mr-baz-tnt/ool-fikr/releases)
 
-**[العربية](#-أوول-فكر)** · **[English](#-english)** · **[لقطات الشاشة / Screenshots](#-لقطات-الشاشة--screenshots)** · **[الخصوصية / Privacy](https://mr-baz-tnt.github.io/ool-fikr-privacy/)**
+**[العربية](#-أوول-فكر)** · **[English](#-english)** · **[الخصوصية / Privacy](https://mr-baz-tnt.github.io/ool-fikr-privacy/)**
 
 </div>
 
@@ -64,16 +66,16 @@ Good thoughts show up at random moments — on a walk, right before sleep, in th
 - **Crafted to the Millimeter for Calm**: Instant voice or text capture, a thumb-friendly tactile category dial, clear step-by-step views, two eye-friendly themes (**Warm Paper** & **Night Dark**), and full bilingual support (Arabic / English).
 - **Encrypted Backup (`.oolfikr`)**: Export a fully encrypted backup locked with a password only you hold, so you can move your ideas to any new phone safely with no forced cloud.
 
+<!--
 ---
 
 ## 📸 لقطات الشاشة / Screenshots
-
-> أضف صور التطبيق داخل مجلد [`docs/screenshots/`](docs/screenshots/) بنفس الأسماء تحت وهتظهر هنا تلقائيًا:
-> *(Place your app screenshots in [`docs/screenshots/`](docs/screenshots/) with the filenames below and they will render here automatically.)*
+Uncomment this section once 01-home.png, 02-ideas.png, and 03-polish.png are added to docs/screenshots/.
 
 | الشاشة الرئيسية — التقاط فوري<br/>*Home — Instant Capture* | صندوق الأفكار وبكرة التصنيفات<br/>*Ideas Box & Tactile Dial* | «سنفرة وتلميع» — خطوة بخطوة<br/>*Sand & Polish — Step by Step* |
 | :---: | :---: | :---: |
 | ![Home Screen](docs/screenshots/01-home.png) | ![Ideas Screen](docs/screenshots/02-ideas.png) | ![Sand & Polish](docs/screenshots/03-polish.png) |
+-->
 
 ---
 
