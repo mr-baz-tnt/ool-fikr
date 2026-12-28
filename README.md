@@ -72,9 +72,13 @@ Good thoughts show up at random moments — on a walk, right before sleep, in th
 
 <div align="center">
 
-| الرئيسية — مساحة التسجيل الهادية<br/>*Home — Pure Capture Canvas* | صندوق الأفكار وشريط التصنيفات<br/>*Ideas Stream & Category Rail* | تفاصيل الفكرة والخطوة الحالية<br/>*Idea Detail & Current Step* |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/01-home-dark-ar.jpg" alt="Home Screen" width="230" /> | <img src="docs/screenshots/02-ideas-dark-ar.jpg" alt="Ideas Screen" width="230" /> | <img src="docs/screenshots/03-detail-dark-ar.jpg" alt="Idea Detail Screen" width="230" /> |
+| الرئيسية (عربي)<br/>*Home (AR)* | الرئيسية (إنجليزي)<br/>*Home (EN)* | لحظة التسجيل<br/>*Voice Capture* | صندوق الأفكار<br/>*Ideas & Category Rail* |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/01-home-dark-ar.jpg" alt="Home Screen Arabic" width="200" /> | <img src="docs/screenshots/04-home-dark-en.jpg" alt="Home Screen English" width="200" /> | <img src="docs/screenshots/05-recording-dark-en.jpg" alt="Voice Capture Untangling" width="200" /> | <img src="docs/screenshots/02-ideas-dark-ar.jpg" alt="Ideas Screen" width="200" /> |
+
+| تفاصيل الفكرة (عربي)<br/>*Idea Detail (AR)* | تفاصيل الفكرة (EN)<br/>*Idea Detail (EN)* | الإعدادات<br/>*Settings Hub* | شرح مفتاح Gemini<br/>*Gemini API Key Guide* |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/03-detail-dark-ar.jpg" alt="Idea Detail Arabic" width="200" /> | <img src="docs/screenshots/06-detail-dark-en.jpg" alt="Idea Detail English" width="200" /> | <img src="docs/screenshots/07-settings-hub-dark-en.jpg" alt="Settings Hub" width="200" /> | <img src="docs/screenshots/08-provider-guide-dark-en.jpg" alt="Gemini API Key Guide" width="200" /> |
 
 </div>
 
