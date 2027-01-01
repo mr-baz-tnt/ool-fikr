@@ -9,7 +9,7 @@
 
 <br />
 
-[![Download OolFikr v1.2.0](https://img.shields.io/badge/Download_APK-v1.2.0-4A6B5D?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mr-baz-tnt/ool-fikr/releases/download/v1.2.0/OolFikr-v1.2.0.apk)
+[![Download OolFikr v1.3.0](https://img.shields.io/badge/Download_APK-v1.3.0-4A6B5D?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mr-baz-tnt/ool-fikr/releases/download/v1.3.0/OolFikr-v1.3.0.apk)
 [![All Releases](https://img.shields.io/badge/Releases-GitHub-2F2A26?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mr-baz-tnt/ool-fikr/releases)
 
 **[العربية](#-أوول-فكر)** · **[English](#-english)** · **[لقطات الشاشة / Screenshots](#-لقطات-الشاشة--screenshots)** · **[الخصوصية / Privacy](https://mr-baz-tnt.github.io/ool-fikr-privacy/)** · **[الموقع / Website](https://ahmedbaz.pages.dev)**
@@ -28,15 +28,15 @@
 
 عملنا **«أوول فكر»** عشان يقدّملك المساحة دي من غير الدوشة المعتادة: مفيش تواريخ استحقاق، مفيش أرقام حمرا أو عدّادات إنجاز بتحسّسك بالتقصير، ومفيش أي ضغط. تطبيق مصمّم بوعي لعقول الـ **ADHD** ولكل حد بيتعب من زحمة التطبيقات التقيلة — تحط فيه فكرتك بالصوت أو الكتابة وتسيبها ترتاح لحد ما تحب ترجعلها.
 
-### ⬇️ التحميل والتثبيت (`v1.2.0`)
+### ⬇️ التحميل والتثبيت (`v1.3.0`)
 
-- **تحميل مباشر**: [**OolFikr-v1.2.0.apk**](https://github.com/mr-baz-tnt/ool-fikr/releases/download/v1.2.0/OolFikr-v1.2.0.apk)
-- **الحجم**: **34.8 MB** (`36,482,830` bytes) · **أندرويد 8.0 أو أحدث** (`arm64-v8a`)
+- **تحميل مباشر**: [**OolFikr-v1.3.0.apk**](https://github.com/mr-baz-tnt/ool-fikr/releases/download/v1.3.0/OolFikr-v1.3.0.apk)
+- **الحجم**: **35.4 MB** (`37,170,874` bytes) · **أندرويد 8.0 أو أحدث** (`arm64-v8a`)
 - **التحقق (SHA-256)**:
   ```text
-  4bf6dbb6be00fe3e85e289a41416612cb01145b99b0b4559fa9f049a7dcc3baa
+  687338daa0b49e373c2f60beeeba06a698fc794f696cc87d816d0b4b5c3ec489
   ```
-- **طريقة التثبيت**: بعد ما تحمّل الملف، افتحه من الإشعارات أو مدير الملفات، واسمح بالتثبيت من هذا المصدر لو الموبايل طلب منك. لو `v1.1.0` أو `v1.0.0` متثبّت عندك، هيتحدّث فوقه مباشرة مع الحفاظ على أفكارك.
+- **طريقة التثبيت**: بعد ما تحمّل الملف، افتحه من الإشعارات أو مدير الملفات، واسمح بالتثبيت من هذا المصدر لو الموبايل طلب منك. لو `v1.2.0` أو أي إصدار سابق متثبّت عندك، هيتحدّث فوقه مباشرة مع الحفاظ على أفكارك.
 
 > **ملاحظة ثقة وتوزيع واضحة**  
 > التطبيق متاح حاليًا كملف APK على GitHub لأنه في مرحلة **الاختبار المغلق قبل النشر على Google Play**. المستودع ده مخصّص **للإصدارات والملفات التعريفية فقط** (الكود المصدري للتطبيق خاص وغير منشور هنا). تقدر تراجع تفاصيل التعامل مع البيانات في [**سياسة الخصوصية**](https://mr-baz-tnt.github.io/ool-fikr-privacy/).
@@ -63,6 +63,7 @@
 
 - **مجاني 100%**: بدون إعلانات، بدون اشتراكات، بدون حسابات، وبدون تتبّع.
 - **ميكروفون واضح وموجات صوتية حيّة**: أيقونة ميكروفون واضحة، وموجات صوتية تفاعلية مع **عدّاد زمني حي وقت التسجيل فقط**، وزراير `إيقاف مؤقت` / `إيقاف وحفظ` / `إلغاء`، وشارة واضحة للمحرك واللغة النشطة.
+- **الالتقاط السريع من أي مكان (جديد في `v1.3.0`)**: زر **مركز التحكم** (`قول فكرة` — يشتغل حتى فوق شاشة القفل)، **ويدجت `1×1` و`2×1`** للشاشة الرئيسية، و**اختصارات سريعة** — كل ده بدون أي خدمات شغالة في الخلفية أو استهلاك بطارية.
 - **مظهرين مريحين للعين**: **ورقي دافئ** و**داكن ليلي**، وواجهة كاملة بالعربي (RTL) والإنجليزي (LTR) مع محاذاة تلقائية لكل فقرة.
 
 </div>
@@ -77,15 +78,15 @@ Good thoughts show up at random moments — on a walk, right before sleep, in th
 
 **Ool Fikr** gives you that space with zero friction: no due dates, no red numbers, no streaks, and no guilt. Designed consciously for **ADHD minds** and anyone tired of noisy, overloaded apps — capture a thought by voice or typing and let it sit calmly until you want to come back to it.
 
-### ⬇️ Download & Install (`v1.2.0`)
+### ⬇️ Download & Install (`v1.3.0`)
 
-- **Direct download**: [**OolFikr-v1.2.0.apk**](https://github.com/mr-baz-tnt/ool-fikr/releases/download/v1.2.0/OolFikr-v1.2.0.apk)
-- **Size**: **34.8 MB** (`36,482,830` bytes) · **Android 8.0+** (`arm64-v8a`)
+- **Direct download**: [**OolFikr-v1.3.0.apk**](https://github.com/mr-baz-tnt/ool-fikr/releases/download/v1.3.0/OolFikr-v1.3.0.apk)
+- **Size**: **35.4 MB** (`37,170,874` bytes) · **Android 8.0+** (`arm64-v8a`)
 - **SHA-256 Checksum**:
   ```text
-  4bf6dbb6be00fe3e85e289a41416612cb01145b99b0b4559fa9f049a7dcc3baa
+  687338daa0b49e373c2f60beeeba06a698fc794f696cc87d816d0b4b5c3ec489
   ```
-- **How to install**: Open the downloaded APK from your notifications or file manager and allow installing from this source if Android asks. If `v1.1.0` or `v1.0.0` is already installed, it updates in place while preserving your local ideas.
+- **How to install**: Open the downloaded APK from your notifications or file manager and allow installing from this source if Android asks. If `v1.2.0` or earlier is already installed, it updates in place while preserving your local ideas.
 
 > **Trust & Distribution Note**  
 > Ool Fikr is currently distributed as a GitHub APK while completing **closed testing ahead of Google Play**. This repository hosts **signed releases and public documentation only** — the app source code is private and not published here. Read exactly how data is handled in the [**Privacy Policy**](https://mr-baz-tnt.github.io/ool-fikr-privacy/).
@@ -112,6 +113,7 @@ Plain and honest breakdown:
 
 - **100% Free**: No ads, no subscriptions, no accounts, and zero tracking.
 - **Clear Live Voice Capture**: Crisp microphone trigger, **live amplitude waveform + active recording timer** (shown strictly while recording), `Pause / Resume`, `Stop & Save`, and `Cancel` controls, plus a clear active engine/language badge.
+- **One-Tap Quick Capture (New in `v1.3.0`)**: **Quick Settings Tile** (`Quick Idea` — works even over the lock screen), **`1×1` & `2×1` Jetpack Glance widgets**, and **static & pinned Home shortcuts** — zero background listeners and zero battery drain.
 - **Two Quiet Themes**: **Warm Paper** and **Night Ink**, with full bilingual support (Arabic RTL & English LTR) and per-paragraph auto-directionality.
 
 ---
@@ -124,9 +126,13 @@ Plain and honest breakdown:
 | :---: | :---: | :---: | :---: |
 | <img src="docs/screenshots/01-home-dark-ar.jpg" alt="Home Screen Arabic" width="200" /> | <img src="docs/screenshots/04-home-dark-en.jpg" alt="Home Screen English" width="200" /> | <img src="docs/screenshots/05-recording-dark-en.jpg" alt="Live Recording Waveform and Timer" width="200" /> | <img src="docs/screenshots/02-ideas-dark-ar.jpg" alt="Ideas Screen" width="200" /> |
 
-| تفاصيل الفكرة (عربي)<br/>*Idea Detail (AR)* | تفاصيل الفكرة (EN + BiDi)<br/>*Idea Detail (EN + BiDi)* | الإعدادات (`v1.2.0`)<br/>*Settings Hub (`v1.2.0`)* | إعدادات متقدمة (اختياري)<br/>*Advanced (Optional)* |
+| تفاصيل الفكرة (عربي)<br/>*Idea Detail (AR)* | تفاصيل الفكرة (EN + BiDi)<br/>*Idea Detail (EN + BiDi)* | الإعدادات<br/>*Settings Hub* | إعدادات متقدمة (اختياري)<br/>*Advanced (Optional)* |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/03-detail-dark-ar.jpg" alt="Idea Detail Arabic" width="200" /> | <img src="docs/screenshots/06-detail-dark-en.jpg" alt="Idea Detail English and BiDi" width="200" /> | <img src="docs/screenshots/07-settings-hub-dark-en.jpg" alt="Settings Hub v1.2.0" width="200" /> | <img src="docs/screenshots/08-provider-guide-dark-en.jpg" alt="Advanced Optional Provider Settings" width="200" /> |
+| <img src="docs/screenshots/03-detail-dark-ar.jpg" alt="Idea Detail Arabic" width="200" /> | <img src="docs/screenshots/06-detail-dark-en.jpg" alt="Idea Detail English and BiDi" width="200" /> | <img src="docs/screenshots/07-settings-hub-dark-en.jpg" alt="Settings Hub" width="200" /> | <img src="docs/screenshots/08-provider-guide-dark-en.jpg" alt="Advanced Optional Provider Settings" width="200" /> |
+
+| الالتقاط السريع (صوت)<br/>*Quick Capture (Voice)* | إعدادات الالتقاط السريع<br/>*Quick Capture Settings* | ويدجت الشاشة (`1×1` و `2×1`)<br/>*Home Widgets (`1×1` & `2×1`)* |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/09-quick-capture-voice.png" alt="Quick Capture Voice Overlay" width="200" /> | <img src="docs/screenshots/10-quick-capture-settings.png" alt="Quick Capture Settings" width="200" /> | <img src="docs/screenshots/11-home-widgets.png" alt="1x1 and 2x1 Home Screen Widgets" width="200" /> |
 
 </div>
 
